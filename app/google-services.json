@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356912075170",
+    "project_id": "mlkitapp-93c5f",
+    "storage_bucket": "mlkitapp-93c5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356912075170:android:d6e46362a0473c0887e2fb",
+        "android_client_info": {
+          "package_name": "com.example.mlkitapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlxA3p7GFTxT9bmM7Nxi2dEpG1tc3MVzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
